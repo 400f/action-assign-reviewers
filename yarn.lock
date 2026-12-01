@@ -21,7 +21,7 @@ __metadata:
     eslint-plugin-prettier: "npm:^5.5.7"
     js-yaml: "npm:^5.5.0"
     prettier: "npm:3.10.1"
-    typescript: "npm:@typescript/typescript6@^6.0.0"
+    typescript: "npm:@typescript/typescript6@^6.0.2"
     typescript7: "npm:typescript@^7.0.2"
   languageName: unknown
   linkType: soft
@@ -3753,7 +3753,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:@typescript/typescript6@^6.0.0":
+"typescript@npm:@typescript/typescript6@^6.0.2":
   version: 6.0.2
   resolution: "@typescript/typescript6@npm:6.0.2"
   dependencies:
@@ -3764,7 +3764,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@patch:typescript@npm%3A@typescript/typescript6@^6.0.0#optional!builtin<compat/typescript>":
+"typescript@patch:typescript@npm%3A@typescript/typescript6@^6.0.2#optional!builtin<compat/typescript>":
   version: 6.0.2
   resolution: "typescript@patch:@typescript/typescript6@npm%3A6.0.2#optional!builtin<compat/typescript>::version=6.0.2&hash=5786d5"
   dependencies:
