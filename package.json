@@ -23,17 +23,17 @@
   ],
   "author": "400F",
   "license": "MIT",
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "@typescript-eslint/eslint-plugin": "^8.73.0",
-    "@typescript-eslint/parser": "^8.73.0",
+    "@types/node": "^24.19.4",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-github": "^6.1.2",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-prettier": "^5.5.7",
